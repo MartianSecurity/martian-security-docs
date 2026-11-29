@@ -16,7 +16,7 @@ The Scanner checks the files you give an agent. It does not replace [Red Team](h
 
 **Upcoming.** GitHub pull-request scanning and the Scanner for [planned On-Premises deployments](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/scanner/self-hosted.md) are upcoming. See [Editions](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/get-started/editions.md).
 
-You can try the public [single-file scan](https://www.martiansecurity.ai/scan/) without signing in. It checks the text of one `SKILL.md` or MCP configuration. It skips external lookups and model analysis, and discards the file and result.
+You can try the public [single-file scan](https://www.martiansecurity.ai/products/scanner/#free-scan) without signing in. It checks the text of one `SKILL.md` or MCP configuration. It skips external lookups and model analysis, and discards the file and result.
 
 Once it is on:
 

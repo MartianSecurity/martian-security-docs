@@ -179,4 +179,4 @@ martian redteam pin run redteam.yaml
 
 -   Compare two runs with `martian redteam compare BASELINE_ID CANDIDATE_ID`: it lists new, fixed and unchanged findings. Write SARIF or JUnit for CI with `-f sarif,junit`.
 -   Coming from promptfoo: [Move a promptfoo red team](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/migrate/promptfoo-redteam.md).
--   [Editions](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/get-started/editions.md#red-team) compares what each edition includes.
+-   [Editions](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/get-started/editions.md) shows where each edition runs and how to start.

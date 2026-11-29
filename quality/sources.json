@@ -138,17 +138,17 @@
       }
     },
     {
-      "reviewedAt": "2026-11-15",
+      "reviewedAt": "2026-11-29",
       "scope": "get-started/editions",
       "repositories": {
-        "MartianSecurity/martian-redteam": "fbc44ca17434c9b8f8a8fbbbc7937b4232eeea7e",
-        "MartianSecurity/MartianBackend": "15e3270090ebacec4ebca404bed30c4d111cd750"
+        "MartianSecurity/martian-redteam": "ceb652e938d921e13a4715be66aba50a8be706ff",
+        "MartianSecurity/MartianBackend": "58ec0703fe360328087c13f8d19972a275ee131b"
       },
       "paths": [
         "MartianSecurity/martian-redteam:src/martian/evals/server/entitlements.py",
         "MartianSecurity/MartianBackend:app/entitlements.py"
       ],
-      "comparison": "Both define the editions community, enterprise and on_premises, and the paid feature keys review_queues and monitoring; no edition sets a limit. The evals core is not in a released SDK. The on-premises licence and every item the editions page labels Planned are not implemented. Page labels: Available means released, Beta means in the hosted beta console, Planned means not released."
+      "comparison": "Both define the editions community, enterprise and on_premises, the three the page names. The page lists no features, statuses or limits, so it makes no claim about the feature keys or the limits."
     },
     {
       "reviewedAt": "2026-11-21",

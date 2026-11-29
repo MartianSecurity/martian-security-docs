@@ -8,7 +8,7 @@ Python SDK · Any developer; no Martian account, API key or model key
 
 `martian ui` starts the Evals UI that ships inside the SDK. It serves one user on your own machine, with no login and no other service. It shows every run that `martian evals run` and the importers recorded in a local data folder, lets you compare runs, read each case’s trace and quality issues, and starts runs of its own against an agent you define. Nothing is sent to Martian.
 
-The Community edition groups your local results under **Evals** and **Red Team**. [Editions](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/get-started/editions.md) shows which workflows need a shared server.
+The Community edition groups your local results under **Evals** and **Red Team**. [Editions](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/get-started/editions.md) shows where each edition runs.
 
 ## Before you start
 
@@ -115,7 +115,7 @@ Quality issues: one group for each failed assessment, such as Failed reason\_cod
 
 Opening the Monitoring address in the local edition shows Not in this edition, with a Go to runs button. The Reviews address says the same for review queues, and the sidebar lists neither.
 
-The sidebar has no **Monitoring** or **Reviews**. Opening `http://127.0.0.1:7600/#/evals/monitoring` or `http://127.0.0.1:7600/#/evals/reviews` shows **Not in this edition**: the Community edition does not include monitoring or review queues. The Runs page has no view of CI sessions or API keys either, because those belong to a shared server. [Editions](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/get-started/editions.md#what-separates-the-editions) lists every difference, including organizations, roles and single sign-on. Your own results stay yours: **Inspect** still lets you rate a result, and **Compare** and the exports work as above.
+The sidebar has no **Monitoring** or **Reviews**. Opening `http://127.0.0.1:7600/#/evals/monitoring` or `http://127.0.0.1:7600/#/evals/reviews` shows **Not in this edition**: the Community edition does not include monitoring or review queues. The Runs page has no view of CI sessions or API keys either, because those belong to a shared server. Your own results stay yours: **Inspect** still lets you rate a result, and **Compare** and the exports work as above.
 
 By default one run and one scoring job may be in progress at once. A launch beyond the limit is refused; raise it with `--concurrency`.
 
@@ -270,4 +270,4 @@ Pushing needs a server that supports Evals push for your organization and the in
 -   [Community quickstart](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/get-started/quickstart.md): record the first runs.
 -   [Run evals locally with a suite file](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/local-evals.md): the checks, judges and options that produce the runs you see here.
 -   Coming from another tool? Bring its results in from [MLflow](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/migrate/mlflow.md), [promptfoo](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/migrate/promptfoo.md) or [Inspect AI](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/migrate/inspect.md).
--   [Editions](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/get-started/editions.md): what Community, Enterprise and On-Premises include.
+-   [Editions](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/get-started/editions.md): where Community, Enterprise and On-Premises run.

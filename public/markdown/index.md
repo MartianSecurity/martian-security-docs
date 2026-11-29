@@ -18,7 +18,7 @@ For more ways to run locally, see the [Local SDK guides](https://raw.githubuserc
 
 ## Set up a shared workspace
 
-[Accept your invitation and sign in](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/get-started/access.md). To record SDK and CI results in the workspace, [configure the SDK for your workspace](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/install-and-configure.md). [Compare editions](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/get-started/editions.md) for availability and access requirements.
+[Accept your invitation and sign in](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/get-started/access.md). To record SDK and CI results in the workspace, [configure the SDK for your workspace](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/install-and-configure.md). [Editions](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/get-started/editions.md) shows where each edition runs and how to start.
 
 ## Explore the product
 

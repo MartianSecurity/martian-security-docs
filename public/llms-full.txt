@@ -22,7 +22,7 @@ For more ways to run locally, see the [Local SDK guides](https://raw.githubuserc
 
 ## Set up a shared workspace
 
-[Accept your invitation and sign in](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/get-started/access.md). To record SDK and CI results in the workspace, [configure the SDK for your workspace](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/install-and-configure.md). [Compare editions](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/get-started/editions.md) for availability and access requirements.
+[Accept your invitation and sign in](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/get-started/access.md). To record SDK and CI results in the workspace, [configure the SDK for your workspace](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/install-and-configure.md). [Editions](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/get-started/editions.md) shows where each edition runs and how to start.
 
 ## Explore the product
 
@@ -4650,85 +4650,17 @@ See the [glossary](https://raw.githubusercontent.com/MartianSecurity/martian-sec
 
 # Editions
 
-> Compare available Community tools, the invitation-only Enterprise beta, and upcoming On-Premises deployments.
+> Community, Enterprise and On-Premises: where each edition runs, who it is for and how to start.
 
 Source: [Web version](https://docs.martiansecurity.ai/get-started/editions/)
 
-## At a glance
+| Edition | Runs on | For | How to start |
+| --- | --- | --- | --- |
+| **Community** | Your laptop, or a small server you run | One engineer or a small team | [Run the Community quickstart](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/get-started/quickstart.md). No account is needed. |
+| **Enterprise** | Martian cloud, in a hosted workspace | Teams that share results and need control | [Request a workspace](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/get-started/access.md). |
+| **On-Premises** | Your own infrastructure | Organizations that cannot send data out | [Discuss your requirements](mailto:founders@martiansecurity.ai). |
 
-| Edition | Availability | How to start |
-| --- | --- | --- |
-| **Community** | **Available**. Open-source SDK and local UI for one user. | [Run the Community quickstart](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/get-started/quickstart.md). No account is needed. |
-| **Enterprise** | **Invite-only beta**. Martian hosts the console and shared workspace. | [Request a workspace](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/get-started/access.md). |
-| **On-Premises** | **Upcoming**. The console is planned for deployment in your infrastructure. | [Discuss your requirements](mailto:founders@martiansecurity.ai). |
-
-**Available** means released for use. **Invite-only beta** means access through a hosted workspace, subject to its roles and configuration. **Upcoming** means there is no public release. A dash means the edition does not include the feature.
-
-Community is published as [`martian-sdk` on PyPI](https://pypi.org/project/martian-sdk/) under the [Apache 2.0 license](https://github.com/MartianSecurity/martian-redteam). Enterprise users can install the same SDK for local work. The [SDK version guide](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/install-and-configure.md#sdk-versions-and-workflows) lists the Python and Docker releases.
-
-## What each edition includes
-
-### Evaluate
-
-| Workflow | Community | Enterprise |
-| --- | --- | --- |
-| [YAML suites](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/local-evals.md) and [Python tests with pytest](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/local-pytest.md) | **Available** with the SDK | **Available** with the same SDK |
-| [Runs, traces, comparisons, datasets, judges and scoring suites in the UI](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/local-ui.md) | **Available** in a local data folder | **Invite-only beta** in the console |
-| [Run tests against your own targets from the local UI](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/local-ui.md#4-run-an-eval-from-the-ui) | **Available** with the target and provider settings you supply | Use the same local UI or [run a workspace evaluation](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/evals/first-run.md) against an approved connection |
-| [Import results from other tools](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/local-sdk.md#import-existing-results) | **Available** for MLflow, promptfoo and Inspect AI | — |
-| [Record CI against an agent and Git revision](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/ci.md) | — | **Invite-only beta** |
-
-### Work as a team
-
-| Workflow | Community | Enterprise |
-| --- | --- | --- |
-| [Organizations, projects and workspace roles](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/reference/permissions.md) | — | **Invite-only beta** |
-| [Assigned review queues](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/evals/human-reviews.md) | — | **Invite-only beta** |
-| [Monitoring for saved runs](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/evals/suites-and-monitoring.md) | — | **Invite-only beta** |
-| Single sign-on, audit logs and service accounts | — | **Upcoming** |
-| Scheduled regression runs, production monitoring and alerts | — | **Upcoming** |
-
-### Export and share evidence
-
--   **Community · Available.** Export CSV and JSON from the UI or [export and restore the local Evals store](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/local-ui.md#export-and-restore-evals-records). The command line also produces JSONL, summary JSON and JUnit reports.
--   **Enterprise · Invite-only beta.** Share results in your workspace or export from [evaluation runs](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/evals/results-and-scores.md) and [assessment history](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/assessments/history-and-exports.md).
--   **Enterprise · Upcoming.** Formal evidence packs and sign-off records.
-
-### Red Team
-
-| Workflow | Community | Enterprise |
-| --- | --- | --- |
-| [Local Red Team results and reports](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/redteam-local.md) | **Available** using your own models | **Available** with the same SDK |
-| [Security assessments in the console](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/get-started/first-assessment.md) | — | **Invite-only beta** |
-| [Workspace Red Team integration](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/redteam.md) | — | **Invite-only beta** with an enabled workspace |
-| SDK-managed campaigns, sandbox-backed SDK runs, and publishing SDK Red Team runs to the console | — | **Upcoming** |
-
-### Scan agent files
-
-| Workflow | Community | Enterprise |
-| --- | --- | --- |
-| [Scan skills, MCP configurations and plugins](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/scanner/overview.md) | — | **Invite-only beta** for workspaces with Scanner access |
-| [Scan pull requests through GitHub](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/scanner/github-app.md) | — | **Upcoming** |
-
-The browser-based [single-file scan](https://www.martiansecurity.ai/scan/) is available without a workspace. [Scanner access and limits](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/scanner/overview.md#who-has-it).
-
-## What separates the editions
-
-|  | Community | Enterprise |
-| --- | --- | --- |
-| Sign-in | One user with no login | Workspace members sign in with assigned roles |
-| Data | Local results in a folder you manage. Targets and judges can use services you configure. | Shared results in the hosted workspace |
-| Access to team features | Individual runs and annotations | Shared projects, assigned reviews, monitoring, and CI sessions |
-
-To run the local UI on a server, use the [Community Docker image](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/local-ui.md#6-run-the-ui-in-a-container) for one user and keep it private.
-
-### Limits
-
-The local UI defaults to one evaluation and one scoring job at a time. Set [`martian ui --concurrency`](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/local-ui.md#1-install-and-start-the-ui) to choose a different allowance. In a shared workspace, check the [workspace limits](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/reference/limits.md).
-
-## Upcoming deployment options
-
-On-Premises is planned for organizations that need the console and data inside their infrastructure. [Plan for the Scanner in that deployment](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/scanner/self-hosted.md) or [contact Martian](mailto:founders@martiansecurity.ai) to discuss requirements.
+Community is published as [`martian-sdk` on PyPI](https://pypi.org/project/martian-sdk/) under the [Apache 2.0 license](https://github.com/MartianSecurity/martian-redteam). Enterprise users can install the same SDK for local work. On-Premises is provided under an agreement with Martian Security, with an offline licence file.
 
 ---
 
@@ -4837,7 +4769,7 @@ Source: [Web version](https://docs.martiansecurity.ai/get-started/quickstart/)
 
 Python SDK · Any developer; no Martian account, API key or model key
 
-The Community edition is open source and runs on your own machine. In this quickstart you install the SDK, run a three-case eval suite against a small example agent, read which case failed and why, fix the agent and run again, then open both runs in the local Evals UI and compare them. You need no Martian account, API key or model key. [Editions](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/get-started/editions.md) compares Community with Enterprise and On-Premises.
+The Community edition is open source and runs on your own machine. In this quickstart you install the SDK, run a three-case eval suite against a small example agent, read which case failed and why, fix the agent and run again, then open both runs in the local Evals UI and compare them. You need no Martian account, API key or model key. [Editions](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/get-started/editions.md) describes Community, Enterprise and On-Premises.
 
 The screenshots were captured with [Martian SDK 0.3.1](https://pypi.org/project/martian-sdk/0.3.1/). The install commands get the current release.
 
@@ -5001,7 +4933,7 @@ The UI has one user and no login. It listens on `127.0.0.1` only. Leave the comm
 5.  Open **Traces** to see six traces, three for each run, and **Overview** for the pass rate of each check across them.
 
 
-The pages you see are those of Community. **Reviews** and **Monitoring** are part of Enterprise and On-Premises and do not appear; [Editions](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/get-started/editions.md#what-separates-the-editions) says what else differs. Everything stays on your machine. [Use the local Evals UI](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/local-ui.md) describes every page, starts a run from the UI and says how to keep the data private.
+The pages you see are those of Community. **Reviews** and **Monitoring** are part of Enterprise and On-Premises and do not appear; [Editions](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/get-started/editions.md) describes the other editions. Everything stays on your machine. [Use the local Evals UI](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/local-ui.md) describes every page, starts a run from the UI and says how to keep the data private.
 
 To see another run, use the same data folder and reload the page. To start an empty workspace, stop the UI and use a new directory for `MARTIAN_EVALS_HOME`.
 
@@ -5022,7 +4954,7 @@ To see another run, use the same data folder and reload the page. To start an em
 -   [Run evals locally with a suite file](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/local-evals.md): test your own agent, add an LLM judge with your own model key, and run the suite in CI.
 -   [Run Python Evals with pytest](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/local-pytest.md) for cases and assertions written in Python.
 -   Coming from another tool? Bring its results into the local Evals UI from [MLflow](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/migrate/mlflow.md), [promptfoo](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/migrate/promptfoo.md) or [Inspect AI](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/migrate/inspect.md).
--   [Editions](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/get-started/editions.md): what Community, Enterprise and On-Premises include.
+-   [Editions](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/get-started/editions.md): where Community, Enterprise and On-Premises run.
 
 ---
 
@@ -6550,7 +6482,7 @@ The Scanner checks the files you give an agent. It does not replace [Red Team](h
 
 **Upcoming.** GitHub pull-request scanning and the Scanner for [planned On-Premises deployments](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/scanner/self-hosted.md) are upcoming. See [Editions](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/get-started/editions.md).
 
-You can try the public [single-file scan](https://www.martiansecurity.ai/scan/) without signing in. It checks the text of one `SKILL.md` or MCP configuration. It skips external lookups and model analysis, and discards the file and result.
+You can try the public [single-file scan](https://www.martiansecurity.ai/products/scanner/#free-scan) without signing in. It checks the text of one `SKILL.md` or MCP configuration. It skips external lookups and model analysis, and discards the file and result.
 
 Once it is on:
 
@@ -6606,7 +6538,7 @@ Source: [Web version](https://docs.martiansecurity.ai/scanner/self-hosted/)
 
 Current beta console · Security engineer of a self-hosted Enterprise installation
 
-**Upcoming.** [On-Premises](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/get-started/editions.md#upcoming-deployment-options) is planned. Use this page to evaluate how the Scanner could fit your own infrastructure. In the self-hosted design, the Scanner runs in your cluster and requires a deployment license and organization access.
+**Upcoming.** [On-Premises](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/get-started/editions.md) is planned. Use this page to evaluate how the Scanner could fit your own infrastructure. In the self-hosted design, the Scanner runs in your cluster and requires a deployment license and organization access.
 
 ## What differs from the hosted console
 
@@ -8338,7 +8270,7 @@ Python SDK · Any developer; no Martian account, API key or model key
 
 `martian ui` starts the Evals UI that ships inside the SDK. It serves one user on your own machine, with no login and no other service. It shows every run that `martian evals run` and the importers recorded in a local data folder, lets you compare runs, read each case’s trace and quality issues, and starts runs of its own against an agent you define. Nothing is sent to Martian.
 
-The Community edition groups your local results under **Evals** and **Red Team**. [Editions](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/get-started/editions.md) shows which workflows need a shared server.
+The Community edition groups your local results under **Evals** and **Red Team**. [Editions](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/get-started/editions.md) shows where each edition runs.
 
 ## Before you start
 
@@ -8445,7 +8377,7 @@ Quality issues: one group for each failed assessment, such as Failed reason\_cod
 
 Opening the Monitoring address in the local edition shows Not in this edition, with a Go to runs button. The Reviews address says the same for review queues, and the sidebar lists neither.
 
-The sidebar has no **Monitoring** or **Reviews**. Opening `http://127.0.0.1:7600/#/evals/monitoring` or `http://127.0.0.1:7600/#/evals/reviews` shows **Not in this edition**: the Community edition does not include monitoring or review queues. The Runs page has no view of CI sessions or API keys either, because those belong to a shared server. [Editions](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/get-started/editions.md#what-separates-the-editions) lists every difference, including organizations, roles and single sign-on. Your own results stay yours: **Inspect** still lets you rate a result, and **Compare** and the exports work as above.
+The sidebar has no **Monitoring** or **Reviews**. Opening `http://127.0.0.1:7600/#/evals/monitoring` or `http://127.0.0.1:7600/#/evals/reviews` shows **Not in this edition**: the Community edition does not include monitoring or review queues. The Runs page has no view of CI sessions or API keys either, because those belong to a shared server. Your own results stay yours: **Inspect** still lets you rate a result, and **Compare** and the exports work as above.
 
 By default one run and one scoring job may be in progress at once. A launch beyond the limit is refused; raise it with `--concurrency`.
 
@@ -8600,7 +8532,7 @@ Pushing needs a server that supports Evals push for your organization and the in
 -   [Community quickstart](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/get-started/quickstart.md): record the first runs.
 -   [Run evals locally with a suite file](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/local-evals.md): the checks, judges and options that produce the runs you see here.
 -   Coming from another tool? Bring its results in from [MLflow](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/migrate/mlflow.md), [promptfoo](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/migrate/promptfoo.md) or [Inspect AI](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/migrate/inspect.md).
--   [Editions](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/get-started/editions.md): what Community, Enterprise and On-Premises include.
+-   [Editions](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/get-started/editions.md): where Community, Enterprise and On-Premises run.
 
 ---
 
@@ -8947,7 +8879,7 @@ martian redteam pin run redteam.yaml
 
 -   Compare two runs with `martian redteam compare BASELINE_ID CANDIDATE_ID`: it lists new, fixed and unchanged findings. Write SARIF or JUnit for CI with `-f sarif,junit`.
 -   Coming from promptfoo: [Move a promptfoo red team](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/migrate/promptfoo-redteam.md).
--   [Editions](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/get-started/editions.md#red-team) compares what each edition includes.
+-   [Editions](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/get-started/editions.md) shows where each edition runs and how to start.
 
 ---
 
