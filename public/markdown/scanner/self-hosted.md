@@ -6,7 +6,7 @@ Source: [Web version](https://docs.martiansecurity.ai/scanner/self-hosted/)
 
 Current beta console · Security engineer of a self-hosted Enterprise installation
 
-**Upcoming.** [On-Premises](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/get-started/editions.md#upcoming-deployment-options) is planned. Use this page to evaluate how the Scanner could fit your own infrastructure. In the self-hosted design, the Scanner runs in your cluster and requires a deployment license and organization access.
+**Upcoming.** [On-Premises](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/get-started/editions.md) is planned. Use this page to evaluate how the Scanner could fit your own infrastructure. In the self-hosted design, the Scanner runs in your cluster and requires a deployment license and organization access.
 
 ## What differs from the hosted console
 

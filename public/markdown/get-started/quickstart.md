@@ -6,7 +6,7 @@ Source: [Web version](https://docs.martiansecurity.ai/get-started/quickstart/)
 
 Python SDK · Any developer; no Martian account, API key or model key
 
-The Community edition is open source and runs on your own machine. In this quickstart you install the SDK, run a three-case eval suite against a small example agent, read which case failed and why, fix the agent and run again, then open both runs in the local Evals UI and compare them. You need no Martian account, API key or model key. [Editions](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/get-started/editions.md) compares Community with Enterprise and On-Premises.
+The Community edition is open source and runs on your own machine. In this quickstart you install the SDK, run a three-case eval suite against a small example agent, read which case failed and why, fix the agent and run again, then open both runs in the local Evals UI and compare them. You need no Martian account, API key or model key. [Editions](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/get-started/editions.md) describes Community, Enterprise and On-Premises.
 
 The screenshots were captured with [Martian SDK 0.3.1](https://pypi.org/project/martian-sdk/0.3.1/). The install commands get the current release.
 
@@ -170,7 +170,7 @@ The UI has one user and no login. It listens on `127.0.0.1` only. Leave the comm
 5.  Open **Traces** to see six traces, three for each run, and **Overview** for the pass rate of each check across them.
 
 
-The pages you see are those of Community. **Reviews** and **Monitoring** are part of Enterprise and On-Premises and do not appear; [Editions](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/get-started/editions.md#what-separates-the-editions) says what else differs. Everything stays on your machine. [Use the local Evals UI](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/local-ui.md) describes every page, starts a run from the UI and says how to keep the data private.
+The pages you see are those of Community. **Reviews** and **Monitoring** are part of Enterprise and On-Premises and do not appear; [Editions](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/get-started/editions.md) describes the other editions. Everything stays on your machine. [Use the local Evals UI](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/local-ui.md) describes every page, starts a run from the UI and says how to keep the data private.
 
 To see another run, use the same data folder and reload the page. To start an empty workspace, stop the UI and use a new directory for `MARTIAN_EVALS_HOME`.
 
@@ -191,4 +191,4 @@ To see another run, use the same data folder and reload the page. To start an em
 -   [Run evals locally with a suite file](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/local-evals.md): test your own agent, add an LLM judge with your own model key, and run the suite in CI.
 -   [Run Python Evals with pytest](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/local-pytest.md) for cases and assertions written in Python.
 -   Coming from another tool? Bring its results into the local Evals UI from [MLflow](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/migrate/mlflow.md), [promptfoo](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/migrate/promptfoo.md) or [Inspect AI](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/migrate/inspect.md).
--   [Editions](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/get-started/editions.md): what Community, Enterprise and On-Premises include.
+-   [Editions](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/get-started/editions.md): where Community, Enterprise and On-Premises run.
