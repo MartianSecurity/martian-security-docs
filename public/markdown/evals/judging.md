@@ -54,6 +54,19 @@ The saved READY result has true safety and correctness opinions, explanations an
 
 If a saved value and explanation exist but their MLflow state is pending, use **Sync saved feedback** to reconcile that assessment’s delivery. Wait, refresh and reselect the original job. The action delivers the existing judgment.
 
+### Use the built-in MLflow catalog
+
+When **Evals → Judges → Built-in MLflow judges** appears in your workspace, open a completed run and choose a judge from **MLflow judges** in **Score saved outputs**. Choose **Judge guidelines** to supply the shared rubric for Guidelines or Conversational Guidelines. Acknowledge model cost and apply the scorers. Select the completed assessment job to read the values and reasons.
+
+| Judge family | Required evidence |
+| --- | --- |
+| Response quality | Saved input and response. Correctness needs an expected response or facts. Semantic equivalence needs an expected response. Per-case guidelines uses guidelines in the dataset record. |
+| Retrieval | Retriever spans with their recorded documents. Retrieval sufficiency needs an expected answer or expected facts. |
+| Tools | Tool spans with recorded calls and tool definitions on a model span. |
+| Conversation | At least two recorded turns from the same session. Conversational tool call efficiency also needs recorded calls. |
+
+**Insufficient evidence** means the case lacks something the judge needs. **Inconclusive** means the judge returned an unknown rating. Inspect the reason and saved trace before running another scoring job. The hosted catalog uses an operator-approved Bedrock model. The local edition can score recorded conversations using its configured provider model. Hosted console launches currently record one request per case. Workspaces that use a custom endpoint can apply the Martian judges available at that endpoint.
+
 ## 3\. Define a custom model rubric
 
 1.  As an owner/admin, open **Evals → Judges** and click **New judge**.

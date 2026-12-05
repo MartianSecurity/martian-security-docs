@@ -2132,7 +2132,8 @@
       "interfaces": [
         "saved outputs",
         "code criteria",
-        "configured model judging"
+        "configured model judging",
+        "built-in MLflow catalogue on versions that expose it"
       ],
       "screenshots": [
         "evals-judging-code",
@@ -2202,7 +2203,7 @@
         "Verify persisted typed feedback and rationale after refresh",
         "Verify disabled model readiness and viewer mutation boundary"
       ],
-      "validationStatus": "Code scoring, built-in correctness/safety and Boolean custom v1/v2/historical-v1 execution passed without target replay. Fifteen model assessments retained native IDs; three existing deliveries needed one explicit sync each. Version history, exact JSON export provenance, refresh, model cost422, stale version409, member definition403, viewer application403/read200 and foreign run404 passed. Numeric/category/text model execution is outside this recorded Boolean walkthrough.",
+      "validationStatus": "Code scoring, built-in correctness/safety and Boolean custom v1/v2/historical-v1 execution passed without target replay. Fifteen model assessments retained native IDs; three existing deliveries needed one explicit sync each. Version history, exact JSON export provenance, refresh, model cost422, stale version409, member definition403, viewer application403/read200 and foreign run404 passed. Numeric/category/text model execution and the built-in MLflow catalogue are outside this recorded Boolean walkthrough.",
       "qualification": "verified",
       "documentationRoute": "/evals/judging/",
       "validation": [
