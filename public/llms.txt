@@ -86,7 +86,7 @@ These public Markdown documents require no login or JavaScript. Guides include p
 
 - [Collect human reviews](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/evals/human-reviews.md?v=3282876b339b): Create typed review queues, answer required questions, verify completion and retain reviewer history.
 
-- [Score saved outputs and define judges](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/evals/judging.md?v=4dafa9cff9a0): Apply code criteria or versioned model rubrics to completed outputs with explicit cost and provenance controls.
+- [Score saved outputs and define judges](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/evals/judging.md?v=071f0159944d): Apply code criteria or versioned model rubrics to completed outputs with explicit cost and provenance controls.
 
 - [Read the Evals dashboard](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/evals/overview.md?v=fbce4fa9d5bc): Interpret project trace volume, errors, latency, recorded usage and typed quality summaries without rerunning a target.
 
@@ -204,6 +204,6 @@ These public Markdown documents require no login or JavaScript. Guides include p
 
 ## Complete reference
 
-- [All documentation](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/llms-full.txt?v=18894266427b): all 92 pages in one text file.
+- [All documentation](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/llms-full.txt?v=008d2f0301b6): all 92 pages in one text file.
 
 - [Website](https://docs.martiansecurity.ai/): the human-readable site. The Markdown mirror is an independent HTTPS access path.

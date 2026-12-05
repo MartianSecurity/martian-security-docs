@@ -1,7 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-12-05",
   "checks": [
+    {
+      "scope": "Built-in MLflow judge catalogue on the local feature branches",
+      "environment": "Local Evals API and Chrome with a disposable SQLite store and a loopback Qwen model",
+      "result": "The local catalog and scoring workflow passed. Hosted qualification is pending.",
+      "details": "Qwen2.5-7B-Instruct served by llama.cpp graded two synthetic cases per MLflow judge. All 42 values survived an Evals restart and matched native feedback IDs. Forty matched the case labels. Chrome submitted the retrieval scoring job and displayed saved values after refresh. An additional six missing-evidence assessments had no verdict. The API refused missing cost acknowledgement and replayed a request ID to its existing job."
+    },
     {
       "scope": "Historical PR5: Production Astro build and Pagefind index",
       "environment": "Node26.13.1 / Astro7.4.11 / Starlight0.42.11",
