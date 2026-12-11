@@ -22,7 +22,7 @@ The Python package and Docker image have separate release versions. Use the Pyth
 | I want to | Start here | Where the result lives |
 | --- | --- | --- |
 | Run an evaluation and compare two versions without an account | [Community quickstart](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/get-started/quickstart.md) | Local result files and the packaged Evals UI |
-| Check a pull request with a deterministic suite | [Run local Evals on pull requests](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/local-ci.md) | Actions job summary and selected artifacts |
+| Gate pull requests with a suite and a red team run | [Run local Evals and red team checks in CI](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/local-ci.md) | Actions job summary and selected artifacts |
 | Move a local Evals store to another machine | [Export and restore Evals records](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/local-ui.md#export-and-restore-evals-records) | A directory of JSONL files and a manifest, with known transport credentials removed |
 | Save a gate against an agent and a tested revision | [Persisted CI session](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/ci.md) | An enabled Martian workspace, using a scoped key |
 

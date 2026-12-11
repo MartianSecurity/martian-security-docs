@@ -203,7 +203,7 @@ Create the local environment in this repository, install the SDK and the applica
 
 ## Run a local suite on pull requests
 
-For an account-free workflow, see [Run local Evals on pull requests](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/local-ci.md).
+For an account-free workflow, see [Run local Evals and red team checks in CI](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/local-ci.md).
 
 ## Retained reports, failures and recovery
 
