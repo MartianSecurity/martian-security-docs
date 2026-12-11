@@ -35,7 +35,6 @@
         "sdk/local-evals",
         "sdk/local-ui",
         "sdk/local-pytest",
-        "sdk/local-ci",
         "sdk/local-installation",
         "sdk/local-datasets",
         "sdk/local-cli",
@@ -45,6 +44,15 @@
         "evals/human-reviews"
       ],
       "reviewedAt": "2026-11-19"
+    },
+    {
+      "version": "0.7.0",
+      "commit": "1702ae67d063bef0daf1cbaf0118811913f7d880",
+      "wheelSHA256": "55b3468fbea665e83059c12e8b061bda456851736ceb43dfea7e3a778d6a2ff3",
+      "usedBy": [
+        "sdk/local-ci"
+      ],
+      "reviewedAt": "2026-12-11"
     }
   ],
   "completenessAudit": {

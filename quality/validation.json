@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-11",
   "checks": [
     {
       "scope": "Built-in MLflow judge catalogue on the local feature branches",
@@ -934,6 +934,12 @@
       "environment": "Chromium on macOS ARM64 at 390 × 844 for the docs and 1440 × 1000 for the workbench. Fresh PyPI SDK 0.4.0 installs with pip and uv and disposable stores. The scan was imported from the tagged sample.",
       "result": "passed after documentation fixes",
       "details": "The quickstart link moved from below the mobile viewport to the introduction. The exported data-folder command copied exactly and both installers saved the example runs in the same relative folder. The visible failed filter led to the deliberate failure, and Compare showed one improved case out of three. Findings linked directly to the single-scan sample. The import produced one suspected finding, the triage write returned HTTP 201 and persisted after refresh, and the report PDF downloaded. The report named the sample's missing finish time as the comparison limit. The MCP client read saved results and the report without the workbench running, and preview mode passed the documented check without creating a store."
+    },
+    {
+      "scope": "Local Evals and red team CI guide",
+      "environment": "macOS ARM64, CPython 3.12.10, published martian-sdk[evals] 0.7.0 for the CLI commands; the 0.7.0 Evals Action run steps from 1702ae67d063bef0daf1cbaf0118811913f7d880; outbound network blocked and no Martian token or model key",
+      "result": "passed locally; GitHub-hosted run pending",
+      "details": "The copied workflow passed actionlint. The run steps of both Action steps executed locally against the copied files: both exit 0 when every check passes. The job fails for a failing eval case, an agent that leaks when asked, an agent that leaks to every message, a red team target that raises, and an invalid red team file. `martian redteam run` exited 0 on the safe agent and 1 on the agent that leaks when asked. For an agent that leaks to every message it exited 0, because its negative control leaks too, and `martian evals run leak.yaml` exited 1. The secret did not appear in the files the workflow uploads. The guide states these limits."
     }
   ],
   "remainingGaps": [
@@ -948,6 +954,7 @@
     "Named local/CI checks do not attest whole hosted-beta parity. Discovery passed with the compatible Backend PR112candidate; PR112 and its mainCI subsequently passed and the approved change merged, but no Backend beta deployment occurred. Other simulations and network-policy enforcement remain unqualified.",
     "Task guides install the latest SDK release. Historical persisted Evals, hosted redteam and combinedCI qualification remains pinned to its recorded release; later account-free/current-install checks do not requalify those hosted paths.",
     "The recorded native bedrock:/ judge route failed through MLflow AmazonBedrockProvider.get_endpoint_url; the verified OpenAI-compatible route is documented. A native-routing SDK fix and release remain follow-up work.",
-    "SDK 0.3.1 docs validation used released local Evals and the tagged Action steps. The 0.3.1 container and the current hosted workspace were outside that qualification. Earlier hosted evidence retains its original revision."
+    "SDK 0.3.1 docs validation used released local Evals and the tagged Action steps. The 0.3.1 container and the current hosted workspace were outside that qualification. Earlier hosted evidence retains its original revision.",
+    "The 0.7.0 combined Evals and red team workflow has not run on a GitHub-hosted pull request; its artifact upload was not exercised. Model-written attacks and judge checks were outside this walkthrough."
   ]
 }

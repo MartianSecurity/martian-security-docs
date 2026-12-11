@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-12-11",
   "guides": [
     {
       "id": "agents/connections",
@@ -4752,7 +4752,7 @@
     },
     {
       "id": "sdk/local-ci",
-      "guide": "Run local Evals on pull requests",
+      "guide": "Run local Evals and red team checks in CI",
       "documentationRoute": "/sdk/local-ci/",
       "role": "Developer who can add a GitHub Actions workflow; no Martian account is needed",
       "environment": "Local SDK",
@@ -4761,28 +4761,34 @@
         "GitHub Actions",
         "Local SDK"
       ],
-      "sdkVersion": "0.3.1",
+      "sdkVersion": "0.7.0",
       "prerequisites": [
         "Python 3.12 or newer",
-        "Install the Local SDK"
+        "Install the Local SDK",
+        "Permission to test the agent"
       ],
       "requiredValidation": [
-        "Lint the copied workflow and execute the pinned action steps, covering passing, failing, and invalid suites",
+        "Lint the copied workflow and execute the pinned action steps, covering passing, failing, and invalid suites and red team files",
+        "Run the copied red team file against a safe and a leaking agent with no model key",
         "Observe the rendered example workflow in a GitHub-hosted pull request"
       ],
       "screenshots": [],
       "sources": [
         {
           "repository": "MartianSecurity/martian-redteam",
-          "commit": "2459bee92fbcd01f9192eee60f1bdf38adac3c18",
+          "commit": "1702ae67d063bef0daf1cbaf0118811913f7d880",
           "paths": [
             ".github/actions/evals/action.yml",
             "scripts/evals_pr_comment.py",
-            "docs/gate-and-ci.md"
+            "docs/gate-and-ci.md",
+            "docs/redteam-run-file.md",
+            "docs/redteam-verdicts.md",
+            "src/martian/redteam/report/files.py",
+            "scripts/redteam_comment.py"
           ]
         }
       ],
-      "validationStatus": "The rendered workflow YAML passed actionlint. The pinned action's run, summary, and gate steps executed locally against the copied suite, enforcing exit codes 0, 1 and 2 and only marking artifacts ready when the invocation wrote results.",
+      "validationStatus": "The copied workflow passed actionlint. The run steps of both Action steps executed locally against the copied files: both exit 0 when every check passes. The job fails for a failing eval case, an agent that leaks when asked, an agent that leaks to every message, a red team target that raises, and an invalid red team file. `martian redteam run` exited 0 on the safe agent and 1 on the agent that leaks when asked. For an agent that leaks to every message it exited 0, because its negative control leaks too, and `martian evals run leak.yaml` exited 1. The secret did not appear in the files the workflow uploads. The guide states these limits. A GitHub-hosted pull request has not been observed.",
       "qualification": "partial",
       "validation": [
         {
@@ -4791,10 +4797,17 @@
           "observedPath": "Local pull-request workflow and pinned action",
           "environment": "macOS ARM64, CPython 3.12.10, released martian-sdk[evals] 0.3.1; GitHub Actions composite steps from 2459bee92fbcd01f9192eee60f1bdf38adac3c18",
           "result": "The rendered workflow YAML passed actionlint. The pinned action's run, summary, and gate steps executed locally against the copied suite, enforcing exit codes 0, 1 and 2 and only marking artifacts ready when the invocation wrote results."
+        },
+        {
+          "date": "2026-12-11",
+          "record": "quality/validation.json",
+          "observedPath": "Local Action steps and CLI commands for Evals and red team gates",
+          "environment": "macOS ARM64, CPython 3.12.10, published martian-sdk[evals] 0.7.0 for the CLI commands; the 0.7.0 Evals Action run steps from 1702ae67d063bef0daf1cbaf0118811913f7d880; outbound network blocked and no Martian token or model key",
+          "result": "The copied workflow passed actionlint. The run steps of both Action steps executed locally against the copied files: both exit 0 when every check passes. The job fails for a failing eval case, an agent that leaks when asked, an agent that leaks to every message, a red team target that raises, and an invalid red team file. `martian redteam run` exited 0 on the safe agent and 1 on the agent that leaks when asked. For an agent that leaks to every message it exited 0, because its negative control leaks too, and `martian evals run leak.yaml` exited 1. The secret did not appear in the files the workflow uploads. The guide states these limits."
         }
       ],
-      "verifiedAt": "2026-11-19",
-      "verifiedEnvironment": "macOS ARM64, CPython 3.12.10, released martian-sdk[evals] 0.3.1; GitHub Actions composite steps from 2459bee92fbcd01f9192eee60f1bdf38adac3c18"
+      "verifiedAt": "2026-12-11",
+      "verifiedEnvironment": "macOS ARM64, CPython 3.12.10, published martian-sdk[evals] 0.7.0 for the CLI commands; the 0.7.0 Evals Action run steps from 1702ae67d063bef0daf1cbaf0118811913f7d880; outbound network blocked and no Martian token or model key"
     },
     {
       "id": "sdk/local-installation",

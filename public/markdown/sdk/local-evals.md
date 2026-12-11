@@ -161,7 +161,7 @@ A judgment that is invalid or uncertain is reported as an **error**, never as a 
 
 ## 7\. Run it in CI
 
-Use [Run local Evals on pull requests](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/local-ci.md) for a read-only GitHub Actions workflow that uses this suite.
+Use [Run local Evals and red team checks in CI](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/local-ci.md) for a read-only GitHub Actions workflow that uses this suite and adds a red team run.
 
 To keep a result tied to an agent and Git revision in a shared workspace, follow [Record CI results in a workspace](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/ci.md).
 
