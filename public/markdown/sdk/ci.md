@@ -6,7 +6,7 @@ Source: [Web version](https://docs.martiansecurity.ai/sdk/ci/)
 
 Python SDK · Scoped machine key; owner/admin issues key and publishes tutorial dataset
 
-Run Evals tests and a redteam suite in one pytest execution to retain a Backend CI session. A required persisted gate checks test coverage, policy, Backend acknowledgment and any required exports. For an account-free check on pull requests, jump to the [local Evals workflow](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/local-ci.md).
+Run Evals tests and a redteam suite in one pytest execution to retain a Backend CI session. A required persisted gate checks test coverage, policy, Backend acknowledgment and any required exports. For an account-free check on pull requests, jump to the [local Evals and red team workflow](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/local-ci.md).
 
 ## Before you start
 

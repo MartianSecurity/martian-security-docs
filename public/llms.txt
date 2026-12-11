@@ -12,7 +12,7 @@ These public Markdown documents require no login or JavaScript. Guides include p
 
 - [Local SDK](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/local-sdk.md?v=ffcbbbeb3f49): Install the Martian SDK, run local Evals, triage security findings, verify fixes, or migrate saved results.
 
-- [Configure the SDK for a workspace](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/install-and-configure.md?v=f8396c34cb55): Install the Martian SDK and configure a workspace key, agent registration, and tested Git revision.
+- [Configure the SDK for a workspace](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/install-and-configure.md?v=4ef55c9a4814): Install the Martian SDK and configure a workspace key, agent registration, and tested Git revision.
 
 - [Budgets, limits and evidence](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/reference/limits.md?v=8bd8aebafa82): Understand bounded execution, stopping, provenance and evidence coverage.
 
@@ -166,13 +166,13 @@ These public Markdown documents require no login or JavaScript. Guides include p
 
 - [Plan for self-hosted Scanner](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/scanner/self-hosted.md?v=eaf8d191dc61): How the Scanner is designed for the planned On-Premises edition, including network and model endpoint settings.
 
-- [Record CI results in a workspace](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/ci.md?v=38205958462b): Run evaluations and adversarial probes in one persisted CI session, verify its result, and retain safe reports.
+- [Record CI results in a workspace](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/ci.md?v=b666ceac3265): Run evaluations and adversarial probes in one persisted CI session, verify its result, and retain safe reports.
 
 - [Record Python Evals in a workspace](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/evaluations.md?v=22d9833c380a): Evaluate a published dataset with Python and verify the saved result in your Martian workspace.
 
-- [Configure the SDK for a workspace](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/install-and-configure.md?v=f8396c34cb55): Install the Martian SDK and configure a workspace key, agent registration, and tested Git revision.
+- [Configure the SDK for a workspace](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/install-and-configure.md?v=4ef55c9a4814): Install the Martian SDK and configure a workspace key, agent registration, and tested Git revision.
 
-- [Run local Evals and red team checks in CI](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/local-ci.md?v=7581120f2c12): Gate pull requests with an eval suite and a red team run on the CI runner, without a Martian account or a model key.
+- [Run local Evals and red team checks in CI](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/local-ci.md?v=4f92aab847d1): Gate pull requests with an eval suite and a red team run on the CI runner, without a Martian account or a model key.
 
 - [CLI command reference](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/local-cli.md?v=b74d9286f0c5): Look up Martian commands for local Evals, starting the UI, importing results, and reviewing saved reports.
 
@@ -204,6 +204,6 @@ These public Markdown documents require no login or JavaScript. Guides include p
 
 ## Complete reference
 
-- [All documentation](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/llms-full.txt?v=678c943d01ed): all 92 pages in one text file.
+- [All documentation](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/llms-full.txt?v=f0967b69ba90): all 92 pages in one text file.
 
 - [Website](https://docs.martiansecurity.ai/): the human-readable site. The Markdown mirror is an independent HTTPS access path.

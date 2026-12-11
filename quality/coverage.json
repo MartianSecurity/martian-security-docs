@@ -4782,11 +4782,13 @@
             "scripts/evals_pr_comment.py",
             "docs/gate-and-ci.md",
             "docs/redteam-run-file.md",
-            "docs/redteam-verdicts.md"
+            "docs/redteam-verdicts.md",
+            "src/martian/redteam/report/files.py",
+            "scripts/redteam_comment.py"
           ]
         }
       ],
-      "validationStatus": "The copied workflow passed actionlint. The Action's run steps executed locally against the copied files: exit 0 when both checks pass, 1 for a failing eval case or an agent that leaks when asked, and 2 for an invalid suite or red team file. The two CLI commands exited 0 on the safe agent and 1 on the leaking agent. The secret did not appear in the files the workflow uploads. An agent that leaks to every message passed the red team gate, because its negative control leaks too; the guide states this. A GitHub-hosted pull request has not been observed.",
+      "validationStatus": "The copied workflow passed actionlint. The run steps of both Action steps executed locally against the copied files: both exit 0 when every check passes. The job fails for a failing eval case, an agent that leaks when asked, an agent that leaks to every message, a red team target that raises, and an invalid red team file. `martian redteam run` exited 0 on the safe agent and 1 on the agent that leaks when asked. For an agent that leaks to every message it exited 0, because its negative control leaks too, and `martian evals run leak.yaml` exited 1. The secret did not appear in the files the workflow uploads. The guide states these limits. A GitHub-hosted pull request has not been observed.",
       "qualification": "partial",
       "validation": [
         {
@@ -4801,7 +4803,7 @@
           "record": "quality/validation.json",
           "observedPath": "Local Action steps and CLI commands for Evals and red team gates",
           "environment": "macOS ARM64, CPython 3.12.10, published martian-sdk[evals] 0.7.0 for the CLI commands; the 0.7.0 Evals Action run steps from 1702ae67d063bef0daf1cbaf0118811913f7d880; outbound network blocked and no Martian token or model key",
-          "result": "The copied workflow passed actionlint. The Action's run steps executed locally against the copied files: exit 0 when both checks pass, 1 for a failing eval case or an agent that leaks when asked, and 2 for an invalid suite or red team file. The two CLI commands exited 0 on the safe agent and 1 on the leaking agent. The secret did not appear in the files the workflow uploads. An agent that leaks to every message passed the red team gate, because its negative control leaks too; the guide states this."
+          "result": "The copied workflow passed actionlint. The run steps of both Action steps executed locally against the copied files: both exit 0 when every check passes. The job fails for a failing eval case, an agent that leaks when asked, an agent that leaks to every message, a red team target that raises, and an invalid red team file. `martian redteam run` exited 0 on the safe agent and 1 on the agent that leaks when asked. For an agent that leaks to every message it exited 0, because its negative control leaks too, and `martian evals run leak.yaml` exited 1. The secret did not appear in the files the workflow uploads. The guide states these limits."
         }
       ],
       "verifiedAt": "2026-12-11",

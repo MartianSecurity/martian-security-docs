@@ -14,7 +14,7 @@ For account-free evaluation and local results, start with the [Local SDK guides]
 
 | Distribution | Version in these guides | Install |
 | --- | --- | --- |
-| Python package | **0.3.1** on Python 3.12 or newer | [PyPI releases](https://pypi.org/project/martian-sdk/#history) and [Local SDK setup](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/local-installation.md) |
+| Python package | **0.3.1** on Python 3.12 or newer; the [CI guide](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/local-ci.md) uses **0.7.0** | [PyPI releases](https://pypi.org/project/martian-sdk/#history) and [Local SDK setup](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/local-installation.md) |
 | Local Evals UI container | **0.2.0** for Linux AMD64 | [Container registry](https://github.com/MartianSecurity/martian-redteam/pkgs/container/martian-evals) and [Docker setup](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/local-ui.md#6-run-the-ui-in-a-container) |
 
 The Python package and Docker image have separate release versions. Use the Python package for features that require SDK 0.3.1. Choose a workflow by where you want the result.
@@ -26,7 +26,7 @@ The Python package and Docker image have separate release versions. Use the Pyth
 | Move a local Evals store to another machine | [Export and restore Evals records](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/local-ui.md#export-and-restore-evals-records) | A directory of JSONL files and a manifest, with known transport credentials removed |
 | Save a gate against an agent and a tested revision | [Persisted CI session](https://raw.githubusercontent.com/MartianSecurity/martian-security-docs/main/public/markdown/sdk/ci.md) | An enabled Martian workspace, using a scoped key |
 
-The 0.3.1 Evals Action reports in the job summary, and each invocation evaluates the suite afresh. Portable Evals exports and pushes remove private connection settings and mask known credential values. Review the files and destination access before sharing them.
+The Evals Action reports in the job summary, and each invocation evaluates the suite afresh. Portable Evals exports and pushes remove private connection settings and mask known credential values. Review the files and destination access before sharing them.
 
 ## Before you start
 
